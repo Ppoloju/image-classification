@@ -91,5 +91,3 @@ The images are small, grayscale and centred, so photographs of real clothing wou
 ## Credits
 Fashion-MNIST by Zalando Research (MIT licence).
 
-## License
-MIT
