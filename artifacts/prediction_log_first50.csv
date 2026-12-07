@@ -1,0 +1,51 @@
+test_index,true_label,predicted_label,confidence,correct
+0,Ankle boot,Ankle boot,0.9999,True
+1,Pullover,Pullover,0.9997,True
+2,Trouser,Trouser,1.0,True
+3,Trouser,Trouser,1.0,True
+4,Shirt,Shirt,0.9938,True
+5,Trouser,Trouser,1.0,True
+6,Coat,Coat,0.955,True
+7,Shirt,Shirt,0.9811,True
+8,Sandal,Sandal,1.0,True
+9,Sneaker,Sneaker,1.0,True
+10,Coat,Coat,0.9585,True
+11,Sandal,Sandal,0.962,True
+12,Sneaker,Sandal,0.5327,False
+13,Dress,Dress,0.9999,True
+14,Coat,Coat,0.9476,True
+15,Trouser,Trouser,1.0,True
+16,Pullover,Pullover,0.9682,True
+17,Coat,Shirt,0.5441,False
+18,Bag,Bag,0.9999,True
+19,T-shirt/top,T-shirt/top,0.9949,True
+20,Pullover,Pullover,0.9958,True
+21,Sandal,Sandal,0.8334,True
+22,Sneaker,Sneaker,1.0,True
+23,Ankle boot,Sandal,0.9985,False
+24,Trouser,Trouser,1.0,True
+25,Coat,Shirt,0.4697,False
+26,Shirt,Shirt,0.9497,True
+27,T-shirt/top,T-shirt/top,0.7515,True
+28,Ankle boot,Ankle boot,0.9984,True
+29,Dress,Dress,0.5596,True
+30,Bag,Bag,1.0,True
+31,Bag,Bag,1.0,True
+32,Dress,Dress,0.5846,True
+33,Dress,Dress,0.9563,True
+34,Bag,Bag,1.0,True
+35,T-shirt/top,T-shirt/top,0.9802,True
+36,Sneaker,Sneaker,1.0,True
+37,Sandal,Sandal,1.0,True
+38,Sneaker,Sneaker,1.0,True
+39,Ankle boot,Ankle boot,1.0,True
+40,Shirt,Shirt,0.9304,True
+41,Trouser,Trouser,1.0,True
+42,Dress,Shirt,0.3879,False
+43,Sneaker,Sneaker,0.8702,True
+44,Shirt,Shirt,0.955,True
+45,Sneaker,Sneaker,0.9937,True
+46,Pullover,Pullover,0.9664,True
+47,Trouser,Trouser,1.0,True
+48,Pullover,Pullover,0.7693,True
+49,Pullover,Shirt,0.5254,False

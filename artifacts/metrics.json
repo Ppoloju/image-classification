@@ -1,0 +1,16 @@
+{
+  "dataset": "fashion_mnist",
+  "test_accuracy": 0.9194,
+  "macro_f1": 0.9198057956963549,
+  "parameters": 468394,
+  "epochs_run": 10,
+  "config": {
+    "dataset": "fashion_mnist",
+    "seed": 42,
+    "val_fraction": 0.1,
+    "batch_size": 128,
+    "max_epochs": 10,
+    "learning_rate": 0.001,
+    "early_stopping_patience": 3
+  }
+}
